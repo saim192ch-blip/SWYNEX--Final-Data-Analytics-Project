@@ -109,9 +109,11 @@ to the `Dashboard_Screenshots` folder, then replace the example paths
 below if your image filenames differ.
 
 ``` markdown
-![Dashboard Page 1](GLobal Ecommerce Anlytics  DB/page1.png)
-![Dashboard Page 2](Geographical REgion Sales DB/page2.png)
-![Dashboard Page 3](Customer Anlysis DB/page3.png)
+[Global Ecommerce Analytics Dashboard](GLobal%20Ecommerce%20Anlytics%20DB/page1.png)
+
+[Geographical Region Sales Dashboard](Geographical%20REgion%20Sales%20DB/page2.png)
+
+[Customer Analysis Dashboard](Customer%20Anlysis%20DB/page3.png)
 ```
 
 ## Skills Demonstrated
